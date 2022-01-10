@@ -22,6 +22,25 @@ Npm:
 - vue-loader@16.8.2
 - vue@3.2.21
 
+Other:
+* "php": "^7.3|^8.0",
+* "fruitcake/laravel-cors": "^2.0",
+* "guzzlehttp/guzzle": "^7.0.1",
+* "inertiajs/inertia-laravel": "^0.4.3",
+* "laravel/framework": "^8.54",
+* "laravel/sanctum": "^2.6",
+* "laravel/tinker": "^2.5",
+* "openfoodfacts/openfoodfacts-laravel": "^0.2.1",
+* "tightenco/ziggy": "^1.0"
+* "facade/ignition": "^2.5",
+* "fakerphp/faker": "^1.9.1",
+* "laravel/breeze": "^1.4",
+* "laravel/sail": "^1.0.1",
+* "mockery/mockery": "^1.4.2",
+* "nascent-africa/jetstrap": "^2.5",
+* "nunomaduro/collision": "^5.0",
+* "phpunit/phpunit": "^9.3.3"
+
 ## Maquettes
 
 <img src="https://i.imgur.com/I8oKH82.png" height="500"/>
