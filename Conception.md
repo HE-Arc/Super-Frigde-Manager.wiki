@@ -22,7 +22,7 @@ Npm:
 - vue-loader@16.8.2
 - vue@3.2.21
 
-Other:
+Composer:
 * "php": "^7.3|^8.0",
 * "fruitcake/laravel-cors": "^2.0",
 * "guzzlehttp/guzzle": "^7.0.1",
