@@ -61,4 +61,6 @@ Tables:
 
 ## Diagramme des routes
 
+Diagramme issu de la conception initiale, non-entièrement représentatif de la version finale.
+
 <img src="https://i.imgur.com/aNyybSn.png" width="700"/>
